@@ -1,0 +1,25 @@
+{
+  "store_info": {
+    "name": "Java Script Coffee",
+    "description": "Brewing robust code and fine caffeine since 2026.",
+    "phone_number": "555-257-2633"
+  },
+  "products": [
+    {
+      "id": "1",
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, sweet aromatic nutty flavor.",
+      "origin": "Colombia",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500"
+    },
+    {
+      "id": "2",
+      "name": "House Blend",
+      "description": "Dark Roast, bold complex flavor profile.",
+      "origin": "Vietnam",
+      "price": 12.50,
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500"
+    }
+  ]
+}
